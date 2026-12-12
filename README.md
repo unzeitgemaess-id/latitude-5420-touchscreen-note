@@ -1,0 +1,1 @@
+# latitude-5420-touchscreen-note
